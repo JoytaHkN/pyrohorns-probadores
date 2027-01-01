@@ -5,8 +5,17 @@
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
     "goal": "Create an account and set up her first item without help.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   },
   {
     "id": "malik",
@@ -14,8 +23,17 @@
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
     "goal": "Reach the main feature as fast as possible, skipping optional steps.",
     "locale": "en-US",
-    "geo": [40.7128, -74.006],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      40.7128,
+      -74.006
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "layla",
@@ -23,8 +41,17 @@
     "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
     "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
     "locale": "ar-EG",
-    "geo": [30.0444, 31.2357],
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "kenji",
@@ -32,8 +59,18 @@
     "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
     "goal": "Finish the main task in short sessions, leaving the app and coming back.",
     "locale": "ja-JP",
-    "geo": [35.6762, 139.6503],
-    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+    "geo": [
+      35.6762,
+      139.6503
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
   },
   {
     "id": "grace",
@@ -41,8 +78,18 @@
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
     "goal": "Read every screen and complete one task without zooming.",
     "locale": "en-US",
-    "geo": [41.8781, -87.6298],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
     "id": "lucia",
@@ -50,8 +97,17 @@
     "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
     "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
     "locale": "es-ES",
-    "geo": [40.4168, -3.7038],
-    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "geo": [
+      40.4168,
+      -3.7038
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "ravi",
@@ -59,8 +115,17 @@
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
     "goal": "Understand what the app is for and finish one task without English.",
     "locale": "hi-IN",
-    "geo": [28.6139, 77.209],
-    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      28.6139,
+      77.209
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "olga",
@@ -68,8 +133,17 @@
     "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
     "goal": "Go through every settings screen and check that each label fits.",
     "locale": "ru-RU",
-    "geo": [55.7558, 37.6173],
-    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      55.7558,
+      37.6173
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "felipe",
@@ -77,8 +151,18 @@
     "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
     "goal": "Get to the main feature as fast as possible and use it twice in a row.",
     "locale": "pt-BR",
-    "geo": [-23.5505, -46.6333],
-    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
+    "geo": [
+      -23.5505,
+      -46.6333
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
   },
   {
     "id": "mehmet",
@@ -86,8 +170,17 @@
     "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
     "goal": "Fill every text field with Turkish characters, emoji and very long text.",
     "locale": "tr-TR",
-    "geo": [41.0082, 28.9784],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      41.0082,
+      28.9784
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "clara",
@@ -95,8 +188,16 @@
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
     "goal": "Explore the app and judge whether it is worth paying for.",
     "locale": "fr-FR",
-    "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      48.8566,
+      2.3522
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "jonas",
@@ -104,8 +205,16 @@
     "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
     "goal": "Complete the main task, then try to break it with odd inputs.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
+      "theme": "dark"
+    }
   },
   {
     "id": "noah",
@@ -113,8 +222,16 @@
     "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
     "goal": "Do the main task quickly between two meetings.",
     "locale": "en-US",
-    "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+    "geo": [
+      30.2672,
+      -97.7431
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "yuki",
@@ -122,8 +239,16 @@
     "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
     "goal": "Explore everything and decide whether she would recommend it to a friend.",
     "locale": "ja-JP",
-    "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
+    "geo": [
+      34.6937,
+      135.5023
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
   },
   {
     "id": "amira",
@@ -131,8 +256,16 @@
     "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
     "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
     "locale": "ar-SA",
-    "geo": [24.7136, 46.6753],
-    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "mateo",
@@ -140,8 +273,16 @@
     "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
     "goal": "Use the main feature, leave the app in the middle of it, then come back.",
     "locale": "es-MX",
-    "geo": [19.4326, -99.1332],
-    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "simulator": "iPad mini (A17 Pro)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "sven",
@@ -149,8 +290,18 @@
     "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
     "goal": "Complete one task: every button must stay readable and reachable.",
     "locale": "sv-SE",
-    "geo": [59.3293, 18.0686],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
+    "geo": [
+      59.3293,
+      18.0686
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "dark",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
   },
   {
     "id": "giulia",
@@ -158,8 +309,16 @@
     "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
     "goal": "Read every screen, including the fine print, and check that no text is cut off.",
     "locale": "it-IT",
-    "geo": [41.9028, 12.4964],
-    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
+    "geo": [
+      41.9028,
+      12.4964
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
   },
   {
     "id": "minjun",
@@ -167,8 +326,16 @@
     "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
     "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
     "locale": "ko-KR",
-    "geo": [37.5665, 126.978],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "small", "theme": "dark"}
+    "geo": [
+      37.5665,
+      126.978
+    ],
+    "device": {
+      "simulator": "iPad Pro 13-inch (M4)",
+      "ios": 18,
+      "text_size": "small",
+      "theme": "dark"
+    }
   },
   {
     "id": "wei",
@@ -176,8 +343,16 @@
     "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
     "goal": "Complete the main task and check translations, dates and number formats.",
     "locale": "zh-CN",
-    "geo": [31.2304, 121.4737],
-    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
+    "geo": [
+      31.2304,
+      121.4737
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "tom",
@@ -185,8 +360,15 @@
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
     "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
   },
   {
     "id": "amelie",
@@ -194,8 +376,15 @@
     "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
     "goal": "Understand the main offer and compare the options before deciding.",
     "locale": "fr-FR",
-    "geo": [45.764, 4.8357],
-    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+    "geo": [
+      45.764,
+      4.8357
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
   },
   {
     "id": "lena",
@@ -203,8 +392,16 @@
     "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
     "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light",
+      "reduce_motion": true
+    }
   },
   {
     "id": "arjun",
@@ -212,7 +409,250 @@
     "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
     "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
     "locale": "en-IN",
-    "geo": [12.9716, 77.5946],
-    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+    "geo": [
+      12.9716,
+      77.5946
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "ph-sofia",
+    "platform": "android",
+    "profile": "Lawyer, 36, lives in the Chat tab, writes long messages and expects nothing to be lost.",
+    "goal": "Stay in the Chat tab. Write one short and one very long message (paste 3,000 characters), long-press a message and try every action in its menu, open the history, search it, rename and delete a conversation (confirm the dialog, then cancel one), open the model chooser, the mode chooser and the attach (+) menu, try the microphone button and decline its permission. Check: text cut at the edges, the send button state with an empty box, the keyboard covering the box, and what the app says when no model is loaded. Also check: (1) attach a picture from the gallery, record a voice message with the microphone and press Send WITHOUT stopping the recording: the picture and the dictated text must go out together; (2) the Stop button cuts the answer at once; (3) the header (title and model selector) is not cut at the largest text size; (4) if a dialog appears while the keyboard is open, its buttons must stay reachable.",
+    "locale": "es-CO",
+    "geo": [
+      4.711,
+      -74.0721
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ph-diego",
+    "platform": "android",
+    "profile": "Self-taught developer, 28, wants to organise projects from the phone.",
+    "goal": "Go to Proyectos (Taller). Create a project named \"Prueba\" and open it. In the project chat read the welcome screen, tap each of the five starter ideas (the last one opens Probadores con IA: go back). Open the project menu (the ⋮) and open every entry once: files, conversations, board, publish, delete (stop at the final confirmation, never confirm). Create two cards in the board with start and end dates and open the timeline view. Check: the strips of buttons at the top (cut or hidden), the sheets with the keyboard open, and the \"Ir al final\" button against the input box. Also check: (1) \"Nuevo proyecto\" with the keyboard open: both buttons (\"Cancelar\" and \"Crear\") must be visible; (2) create a project with a 60-character name: it must be readable or end with an ellipsis, and the full name must be reachable; (3) the project chat must say which project it belongs to; (4) every icon button (for example the trash can) should be at least 48 dp; (5) in the \"Probadores con IA\" screen, if reports exist, try the buttons \"Bloquean\", \"Todos\" and \"Descartar\".",
+    "locale": "es-MX",
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "ph-camila",
+    "platform": "android",
+    "profile": "Accountant, 33, tracks every expense and distrusts apps that round numbers.",
+    "goal": "Open Explorar → Finanzas. Register a credit card named \"Tarjeta de ejemplo\" ending 4321 with a limit of 1,000,000, a bank account \"Cuenta de ejemplo\", and add three expenses by hand (one with decimals, one with a very large amount, one with an empty name: it must not crash). Open the summary by day, week and month, the monthly payments and the budgets. Check: the available balance of the card goes down after an expense, amounts are not cut or wrapped badly at 130% font, negative numbers, and the empty states. Use only invented data. Also check: (1) the currency symbol is the same on every screen and in every list; (2) a typed amount with decimals appears exactly as typed, never rounded without saying so; (3) the tab strip (including \"Patrimonio\") is fully reachable at the largest text size, and a cut-off strip shows that it scrolls; (4) after a purchase on the credit card, the available limit goes down by the same amount; (5) an amount of 0, a negative one and a huge one are handled with a clear message.",
+    "locale": "es-AR",
+    "geo": [
+      -34.6037,
+      -58.3816
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ph-tomas",
+    "platform": "android",
+    "profile": "Freelance designer, 31, runs his whole day from notes and reminders.",
+    "goal": "Open Explorar → Productividad. In Notas create three notes (one with a very long title, one empty, one with emojis), edit, pin, search and delete one. In Agenda and Calendario create an event for tomorrow with a reminder (accept or decline the notification permission, both ways if you can). In Tareas create and tick tasks. Open Rutinas and Conversor. Check: dates and hours in the Spanish locale, the date wheels, the empty states, the back button on every screen, and that nothing you typed is lost after leaving the app and returning. Also check: (1) the floating \"+\" button never covers the help text or the last item of a list; (2) strips of chips show that they scroll and no chip is cut in half; (3) a note with only emojis or only spaces is handled; (4) a reminder in the past says so; (5) deleting asks for confirmation or offers to undo.",
+    "locale": "es-CL",
+    "geo": [
+      -33.4489,
+      -70.6693
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ph-valentina",
+    "platform": "android",
+    "profile": "University student, 20, learning computing from zero.",
+    "goal": "Open Explorar → Aprendizaje. In Aprender informática open three lessons (one about hardware, one about networks, one of your choice). Tap the elements of each diagram, use the simulators, read the web pages inside the lesson, go back and forth. Open Supervivencia and read two chapters. Open Bandit and look at its levels (do not connect). Check: diagram labels that overlap, icons cut, text that does not fit at 130% font, simulators that freeze, and a lesson that cannot be left. Also check: (1) the progress ring text (for example \"0/48\" and \"lecciones\") stays on one line and inside the ring at the largest text size; (2) diagram labels never overlap and every element can be tapped; (3) going back and forward keeps the lesson progress; (4) a simulator with extreme values (zero, a huge number) does not freeze.",
+    "locale": "es-PE",
+    "geo": [
+      -12.0464,
+      -77.0428
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "ph-andres",
+    "platform": "android",
+    "profile": "Content creator, 25, saves videos and edits photos on the phone.",
+    "goal": "Open Explorar → Multimedia. In Descargar videos paste a made-up address (https://ejemplo.invalid/video) and read the error; open the quality, format and destination options (never download real content). Open Descargar imágenes, Transcribir, Escáner, Fotos pro and Ubicar foto: decline every camera and gallery permission once, then accept it. Check: what the app says without permission, empty states, option sheets with the keyboard open, and chips that overflow. Also check: (1) the example text of the link field is fully visible or ends with an ellipsis; (2) the error for an invalid address says what to do next, in plain Spanish; (3) the quality, format and destination options are reachable with the keyboard open and at the largest text size; (4) nothing starts downloading real content.",
+    "locale": "es-MX",
+    "geo": [
+      20.6597,
+      -103.3496
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "ph-isabel",
+    "platform": "android",
+    "profile": "Physics teacher, 42, measures everything around her.",
+    "goal": "Open Explorar → Medición. In Sensores open each tab (movement, sound meter, light meter, magnetometer): pause, resume, export the CSV, switch tab while it records, rotate the phone, send the app to the background and return. Decline the microphone permission once and read what the app says. In Conversor convert between all 19 quantities and the currencies, with 0, a negative number, a huge number and a decimal comma. Check: charts that do not redraw, values that do not change, and the unit names cut. Also check: (1) decline the microphone permission and read how the sound meter explains it; (2) rotate while recording: the chart and the values must survive; (3) send the app to the background: the sensors must stop, and resume or ask when coming back; (4) export the CSV with no samples: the message must be clear.",
+    "locale": "es-ES",
+    "geo": [
+      37.3891,
+      -5.9845
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ph-joaquin",
+    "platform": "android",
+    "profile": "Sysadmin, 38, wants to reach his computer from the phone.",
+    "goal": "Open Explorar → Conectividad. In Mi PC go through the guide: change the computer in the wheel (every system), fold and unfold steps, mark steps as done, copy a command, read the optional RustDesk step. Open VPN, Compartir cerca and the Terminal tab without installing anything (decline any installation of Debian or Node). Check: the step counter, the wheel with the keyboard, commands in their boxes that overflow, the copy confirmation strip, and any screen that traps the user without a back button. Also check: (1) folded steps stay folded after leaving and returning; (2) copying a command shows a quick notice, not a dialog that needs an \"Aceptar\"; (3) long commands scroll sideways inside their box and are never cut at the screen edge; (4) for each system in the wheel, the steps use that system's own commands (no apt on Windows, no winget on Linux); (5) the SSH key step says plainly that a password is no longer accepted.",
+    "locale": "es-CL",
+    "geo": [
+      -33.4372,
+      -70.6506
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "ph-renata",
+    "platform": "android",
+    "profile": "Cautious user, 45, reads every option before she touches it.",
+    "goal": "Open the Perfil tab and open every one of its rows once. Change the theme (light, dark, system) and the text size through all steps up to the largest, going back to Chat and Explorar after each change. Open Privacidad de mi información, Borrar datos (stop at the confirmation: cancel), the permissions page and the language page. Check: any screen where the largest text hides a button, rows that cut their label, the toggles that do not keep their state after leaving, and warnings that are confusing. Also check: (1) the subtitle of the theme switch describes the CURRENT state (light or dark), not always the dark one; (2) at every text size, no word is split in the middle (\"Explor/ar\", \"Agrega/r\") in the title of each tab, in the bottom bar and in the favourites; (3) every switch is announced with its name and state, not only \"on\" or \"off\"; (4) no key dialog is left without a way to close it.",
+    "locale": "es-ES",
+    "geo": [
+      41.3874,
+      2.1686
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, large font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.5,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ph-mateo",
+    "platform": "android",
+    "profile": "Hobbyist, 24, compares AI models and watches the phone memory.",
+    "goal": "Open Modelos: visit every area tab (Conversar, Programación, Ciberseguridad, Ver imágenes, Crear imágenes, Complementos), read the cards (size, fits or not), open the detail of three models, never start a download. Open Uso, Diagnóstico (generate the report but do not include texts), Reparto de modelos and the automatic selector. Check: cards cut in two columns, tabs that overflow, the memory colours (green, yellow, red) for a small phone, and counters that show odd numbers like NaN or empty. Also check: (1) try to use a model that is NOT downloaded: the app must say it is missing and how to get it, never that it \"does not fit\"; (2) when the app says a model does not fit, the numbers must be consistent: the message must explain the safety margin if the free memory is above the size needed; (3) the introduction must not mark a missing model as checked; (4) the buttons of the memory dialog are reachable with the keyboard open.",
+    "locale": "es-AR",
+    "geo": [
+      -31.4201,
+      -64.1888
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "ph-lorena",
+    "platform": "android",
+    "profile": "Master student, 27, studies from documents and notebooks.",
+    "goal": "Open Cuadernos and create a notebook \"Prueba\" with a pasted text of about 2,000 words. Open Documentos and Materia, try to add a PDF (cancel the file picker once), read the empty states. Try the study actions (summary, guide, podcast, video) and read what the app says without a model or an account, do not sign in. Open the history, select two chats with a long press and try \"Guardar en PDF\". Check: dead buttons, progress that never ends, text cut in sheets, and the file picker returning with nothing selected. Also check: (1) on this tablet, the system taskbar must not hide any bottom button (for example \"Nuevo\", \"Crear\", \"Enviar\"): scroll and check the last element of every screen; (2) pasting 2,000 words does not freeze the screen; (3) the empty states of Documentos and Materia say what to do; (4) cancelling the file picker leaves the screen as it was.",
+    "locale": "es-CO",
+    "geo": [
+      6.2442,
+      -75.5812
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1,
+      "theme": "light"
+    }
+  },
+  {
+    "id": "ph-hugo",
+    "platform": "android",
+    "profile": "Security student, 22, reads every tool list and takes notes.",
+    "goal": "Open Explorar → Seguridad. In Ciberseguridad open each subject, read the content and its study menu. Open Arsenal OSINT: wait for the list, search \"dns\", mark two favourites, filter by \"en el teléfono\", open one tool and read its install command (never run it). Open Laboratorio en casa and Auditoría. Check: long lists that stutter or cut text, the search box with the keyboard, filters that overflow, and any warning that is missing before something risky. Also check: (1) the search box has a button to clear it; (2) the \"A la terminal\" command of any tool is shown before running and never contains ; | $ or backticks; (3) with no internet, the Arsenal OSINT list says so clearly and keeps what it had; (4) the text \"solo en un laboratorio propio\" appears wherever a tool could be misused.",
+    "locale": "es-MX",
+    "geo": [
+      25.6866,
+      -100.3161
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.15,
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "ph-pablo",
+    "platform": "android",
+    "profile": "Impatient user, 34, does things in the wrong order and interrupts everything.",
+    "goal": "Break the app by using it badly. On at least eight different screens (Chat, Taller, Explorar, Perfil and four tools): rotate the phone to landscape and back, send the app to the background and return after 20 seconds, press back many times fast, double-tap buttons, open a screen and switch to another tab before it loads, change the system language and the font size while the app is open, turn the network off and on. Check: crashes, blank screens, a screen that loses what was typed, and a state that cannot be left. Also check: (1) type a long text in Chat, rotate twice and go to the background: the text must still be there; (2) double-tap \"Enviar\" and \"Crear\": nothing must be sent or created twice; (3) turn the network off in the middle of a download list or a search: there must be a message and a way to retry; (4) change the system font size while a dialog is open; (5) after every crash, note the exact screen and the last three actions.",
+    "locale": "es-MX",
+    "geo": [
+      19.0414,
+      -98.2063
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1,
+      "theme": "light",
+      "network": "flaky"
+    }
   }
 ]
